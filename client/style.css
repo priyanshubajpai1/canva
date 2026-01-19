@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#toolbar {
+    display: flex;
+    gap: 10px;
+    margin: 10px;
+    flex-wrap: wrap;
+}
+
+#canvas {
+    border: 1px solid black;
+    background: white;
+    touch-action: none; /* For mobile touch */
+}
+
+#users, #performance {
+    margin-top: 10px;
+}
